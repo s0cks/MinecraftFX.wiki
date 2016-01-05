@@ -1,4 +1,4 @@
-```
+```java
 @SideOnly(Side.CLIENT)
 public final class MCFXExampleFrame
 extends MFrame{
