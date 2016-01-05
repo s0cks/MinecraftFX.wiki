@@ -1,6 +1,6 @@
 # MToggleButton
 
-```
+```java
 // Create new instance of MToggleButton
 MToggleButton button = new MToggleButton("Hello World");
 // Add a simple action listener to receive clicks
