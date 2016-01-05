@@ -1,5 +1,8 @@
 # MToggleButton
 
+Toggle buttons are just buttons that can be toggled on and off.
+
+
 ```java
 // Create new instance of MToggleButton
 MToggleButton button = new MToggleButton("Hello World");
@@ -16,6 +19,9 @@ this.add(button);
 ```
 
 # MButton
+
+Just your plain old button
+
 ```java
 // Create a new instance of MButton
 MButton button = new MButton("Hello World");
